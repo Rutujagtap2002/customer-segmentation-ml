@@ -1,0 +1,9 @@
+# Ignore dataset
+*.csv
+
+# Ignore cache files
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
